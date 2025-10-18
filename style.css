@@ -1,0 +1,34 @@
+/*importer des fonts */
+@font-face { 
+    font-family: Noser; 
+    src: url('Noser.otf'); } 
+@font-face {
+    font-family: Lato;
+    src: url(Lato-Regular.ttf);
+}
+
+
+
+
+
+
+
+img {
+width: 300px;
+
+}
+
+body {
+    text-align: center;
+    font-family: 'Source Sans Pro';
+    background-color: #3A4F41;
+    color: #F25F5C;
+}
+
+h1{
+    font-family: Noser;
+}
+
+p{
+    font-family: Lato
+}
